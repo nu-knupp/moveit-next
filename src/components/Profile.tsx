@@ -7,7 +7,7 @@ export function Profile() {
                 alt="Nubia Knupp" 
             />
             <div>
-                <strong>Nubia Knupp</strong>
+                <strong>Núbia Knupp</strong>
                 <p>
                     <img src="icons/level.svg" alt="Level" />
                     Level 1
