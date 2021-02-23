@@ -1,3 +1,7 @@
 export function CompleteChallenges() {
-    return;
+    return (
+        <div>
+            
+        </div>
+    );
 }
