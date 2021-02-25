@@ -5,6 +5,7 @@ import styles from '../styles/pages/Home.module.css'
 import { Countdown } from '../components/Countdown'
 import { Profile } from '../components/Profile'
 import Head from 'next/head'
+import { CountdownProvider } from '../contexts/CountdownContext'
 
 
 export default function Home() {
@@ -14,16 +15,18 @@ export default function Home() {
         <title>Início | move.it</title>
       </Head>
       <ExperienceBar />
-      <section>
-        <div>
-          <Profile />
-          <CompleteChallenges />
-          <Countdown />
-        </div>
-        <div>
-          <ChallengeBox />
-        </div>
-      </section>
+      <CountdownProvider>
+        <section>
+          <div>
+            <Profile />
+            <CompleteChallenges />
+            <Countdown />
+          </div>
+          <div>
+            <ChallengeBox />
+          </div>
+        </section>
+      </CountdownProvider>
     </div>
   )
 }
